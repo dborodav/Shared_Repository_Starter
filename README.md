@@ -1,8 +1,8 @@
 # Student Study Hub
 
-**Project topic:** Student Study Hub (same topic for every team)  
-**Team members:** [Student A] and [Student B]  
-**Repository URL:** [add GitHub link]
+**Project topic:** Student Study Hub 
+**Team members:** Daria   
+**Repository URL:** https://github.com/dborodav/Shared_Repository_Starter
 
 ## Purpose
 This small website is a practice artifact for collaborative Git and GitHub workflows. Visual sophistication is not graded.
@@ -32,8 +32,8 @@ If your repository or GitHub Project board is private, grant the instructor acce
 - Do any `git revert` demonstration on a separate branch, and merge through a reviewed PR.
 
 ## Release
-**Version:** [add tag when released]  
-**Summary:** [describe finished changes]
+**Version:** 1.0.0
+**Summary:** Simple Student Study Hub
 
 ## Sources (if applicable)
 Add URLs for any facts/images/content drawn from other sources. Do not include copyrighted materials without permission.
